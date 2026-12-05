@@ -17,12 +17,13 @@
 
 ---
 
-<a id="overview"></a>[📌 Overview](#overview) | <a id="features"></a>[✨ Features](#features) | <a id="tech-stack"></a>[🛠️ Tech Stack](#tech-stack) | <a id="architecture"></a>[🏗️ Architecture](#architecture) | <a id="getting-started"></a>[⚙️ Getting Started](#getting-started)
+[📌 Overview](#overview) | [✨ Features](#key-features) | [🛠️ Tech Stack](#technology-stack) | [🏗️ Architecture](#architecture) | [⚙️ Getting Started](#getting-started)
 
 ---
 
 ---
 
+<a id="overview"></a>
 ## 📌 Overview
 
 **ClearPath** is an intelligent academic analytics and backlog recovery platform designed to help students understand, monitor, and improve their academic performance.
@@ -49,6 +50,7 @@ Instead of simply displaying academic records, it helps transform those records 
 
 ---
 
+<a id="key-features"></a>
 ## ✨ Key Features
 
 ### 📊 1. Academic Dashboard
@@ -105,6 +107,7 @@ Instead of simply displaying academic records, it helps transform those records 
 
 ---
 
+<a id="technology-stack"></a>
 ## 🛠️ Technology Stack
 
 | Layer | Technologies |
@@ -122,6 +125,7 @@ Instead of simply displaying academic records, it helps transform those records 
 
 ---
 
+<a id="architecture"></a>
 ## 🏗️ Architecture
 
 ClearPath follows a layered backend architecture with a separate React frontend.
@@ -208,6 +212,7 @@ ClearPath/
 
 ---
 
+<a id="getting-started"></a>
 ## ⚙️ Getting Started
 
 Follow these instructions to run ClearPath locally.
