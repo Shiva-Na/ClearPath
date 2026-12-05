@@ -50,6 +50,31 @@ Instead of simply displaying academic records, it helps transform those records 
 
 ---
 
+---
+
+## 🖥️ Application Screenshots
+
+### 📊 Dashboard
+![ClearPath Dashboard](screenshots/dashboard.png)
+
+### 📈 Academic Analytics
+![Academic Analytics](screenshots/analytics.png)
+
+### 📚 Academic Information
+![Academic Information](screenshots/academic-information.png)
+
+### 📝 Examination Attempts
+![Examination Attempts](screenshots/exam-attempts.png)
+
+### 🔔 Notifications
+![ClearPath Notifications](screenshots/notifications.png)
+
+### 👤 Student Profile
+![Student Profile](screenshots/profile.png)
+
+---
+
+
 <a id="key-features"></a>
 ## ✨ Key Features
 
