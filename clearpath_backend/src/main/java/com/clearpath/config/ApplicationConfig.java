@@ -1,5 +1,4 @@
 package com.clearpath.config;
-
 import com.clearpath.repository.UserRepository;
 import lombok.RequiredArgsConstructor;
 import org.springframework.context.annotation.Bean;
