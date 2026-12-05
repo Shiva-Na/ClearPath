@@ -1,0 +1,63 @@
+
+# IntelliJ
+.idea/
+*.iml
+
+# Java / Maven
+**/target/
+**/.mvn/wrapper/maven-wrapper.jar
+
+# Node
+**/node_modules/
+**/dist/
+
+# Environment files and secrets
+**/.env
+**/.env.*
+!**/.env.example
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Sensitive backend configuration
+clearpath_backend/src/main/resources/application.properties
+
+# Environment secrets
+.env
+.env.*
+**/.env
+**/.env.*
+
+# Generated files
+**/target/
+**/node_modules/
+**/dist/
+
+# IDE files
+.idea/
+*.iml
+
+# All backend application configurations
+**/src/main/resources/application.properties
+
+# Duplicate extracted backend copy
+clearpath_backend/clearpath (1)/
+
+# Secrets
+.env
+.env.*
+**/.env
+**/.env.*
+
+# Generated files
+**/target/
+**/node_modules/
+**/dist/
+
+# IDE
+.idea/
+*.iml
