@@ -17,11 +17,7 @@
 
 ---
 
-[📌 Overview](#overview) |
-[✨ Features](#key-features) |
-[🛠️ Tech Stack](#technology-stack) |
-[🏗️ Architecture](#architecture) |
-[⚙️ Getting Started](#getting-started)
+[📌 Overview](#-overview) | [✨ Features](#-key-features) | [🛠️ Tech Stack](#-technology-stack) | [🏗️ Architecture](#-architecture) | [⚙️ Getting Started](#-getting-started)
 
 ---
 
