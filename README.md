@@ -17,7 +17,7 @@
 
 ---
 
-[📌 Overview](#-overview) | [✨ Features](#-key-features) | [🛠️ Tech Stack](#-technology-stack) | [🏗️ Architecture](#-architecture) | [⚙️ Getting Started](#-getting-started)
+<a id="overview"></a>[📌 Overview](#overview) | <a id="features"></a>[✨ Features](#features) | <a id="tech-stack"></a>[🛠️ Tech Stack](#tech-stack) | <a id="architecture"></a>[🏗️ Architecture](#architecture) | <a id="getting-started"></a>[⚙️ Getting Started](#getting-started)
 
 ---
 
