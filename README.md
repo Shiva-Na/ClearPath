@@ -15,9 +15,11 @@
 
 </p>
 
-<p align="center">
-  **[Overview](#-overview) • [Features](#-key-features) • [Tech Stack](#-technology-stack) • [Architecture](#-architecture) • [Getting Started](#-getting-started)**
-</p>
+---
+
+[📌 Overview](#-overview) | [✨ Features](#-key-features) | [🛠️ Tech Stack](#-technology-stack) | [🏗️ Architecture](#-architecture) | [⚙️ Getting Started](#-getting-started)
+
+---
 
 ---
 
