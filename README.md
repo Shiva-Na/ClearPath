@@ -2,11 +2,22 @@
 
 ### Intelligent Academic Analytics & Backlog Recovery Platform
 
-\<p align="center">   \<strong>Turning Academic Challenges into Actionable Recovery Plans.\</strong> \</p>
+**Turning Academic Challenges into Actionable Recovery Plans.**
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/Java-21-orange?logo=openjdk](https://img.shields.io/badge/Java-21-orange?logo=openjdk)" alt="Java 21"/>   \<img src="[https://img.shields.io/badge/Spring%20Boot-3.5-green?logo=springboot](https://img.shields.io/badge/Spring%20Boot-3.5-green?logo=springboot)" alt="Spring Boot"/>   \<img src="[https://img.shields.io/badge/React-19-blue?logo=react](https://img.shields.io/badge/React-19-blue?logo=react)" alt="React"/>   \<img src="[https://img.shields.io/badge/PostgreSQL-Database-4169E1?logo=postgresql](https://img.shields.io/badge/PostgreSQL-Database-4169E1?logo=postgresql)" alt="PostgreSQL"/>   \<img src="[https://img.shields.io/badge/Authentication-JWT-black?logo=jsonwebtokens](https://img.shields.io/badge/Authentication-JWT-black?logo=jsonwebtokens)" alt="JWT"/>   \<img src="[https://img.shields.io/badge/Build-Maven-C71A36?logo=apachemaven](https://img.shields.io/badge/Build-Maven-C71A36?logo=apachemaven)" alt="Maven"/> \</p>
+<p align="center">
 
-\<p align="center">   \<a href="#-overview">Overview\</a> •   \<a href="#-key-features">Features\</a> •   \<a href="#-technology-stack">Tech Stack\</a> •   \<a href="#-architecture">Architecture\</a> •   \<a href="#-getting-started">Getting Started\</a> \</p>
+![Java](https://img.shields.io/badge/Java-21-orange?logo=openjdk)
+![Spring Boot](https://img.shields.io/badge/Spring%20Boot-3.5-green?logo=springboot)
+![React](https://img.shields.io/badge/React-19-blue?logo=react)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-Database-4169E1?logo=postgresql)
+![JWT](https://img.shields.io/badge/Authentication-JWT-black?logo=jsonwebtokens)
+![Maven](https://img.shields.io/badge/Build-Maven-C71A36?logo=apachemaven)
+
+</p>
+
+<p align="center">
+  **[Overview](#-overview) • [Features](#-key-features) • [Tech Stack](#-technology-stack) • [Architecture](#-architecture) • [Getting Started](#-getting-started)**
+</p>
 
 ---
 
@@ -39,53 +50,45 @@ Instead of simply displaying academic records, it helps transform those records 
 ## ✨ Key Features
 
 ### 📊 1. Academic Dashboard
-
 - Centralized view of academic performance.
 - Overview of backlogs and academic progress.
 - Quick access to important academic information.
 - Performance indicators and academic summaries.
 
 ### 📚 2. Backlog Management
-
 - Maintain and track academic backlogs.
 - Monitor backlog-related information.
 - Identify subjects requiring attention.
 - Support structured backlog recovery.
 
 ### 🧠 3. Academic Risk Assessment
-
 - Rule-based academic risk evaluation.
 - Academic risk classification.
 - Identification of factors contributing to academic risk.
 - Helps students understand areas requiring improvement.
 
 ### 📈 4. Academic Analytics
-
 - Analyze academic performance.
 - Evaluate academic progress.
 - Identify weak subjects.
 - Generate meaningful academic insights.
 
 ### 🎯 5. Pass Probability Estimation
-
 - Estimate examination pass probability using academic indicators.
 - Consider academic performance and active backlogs.
 - Provide an additional perspective on academic readiness.
 
 ### 🗺️ 6. Backlog Recovery Roadmap
-
 - Generate structured academic recovery recommendations.
 - Support backlog prioritization.
 - Help students organize their recovery efforts.
 
 ### 📝 7. Examination Attempt Tracking
-
 - Maintain examination attempt records.
 - Track subject-wise examination information.
 - Support academic progress monitoring.
 
 ### 🔔 8. Notification System
-
 - Academic alerts and notifications.
 - Backlog-related notifications.
 - Weak-subject alerts.
@@ -93,28 +96,27 @@ Instead of simply displaying academic records, it helps transform those records 
 - Recovery roadmap notifications.
 
 ### 🔐 9. Secure Authentication
-
 - User registration and login.
 - JWT-based authentication.
 - Spring Security integration.
-- Password encryption using BCrypt.
+- Password hashing using BCrypt.
 
 ---
 
 ## 🛠️ Technology Stack
 
-| Layer                | Technologies                        |
-| -------------------- | ----------------------------------- |
-| Frontend             | React, JavaScript, HTML, CSS        |
-| Build Tool           | Vite                                |
-| Backend              | Java, Spring Boot                   |
-| Backend Architecture | Spring MVC, REST APIs               |
-| Security             | Spring Security, JWT, BCrypt        |
-| Persistence          | Spring Data JPA, Hibernate          |
-| Database             | PostgreSQL                          |
-| Build Management     | Maven                               |
-| API Testing          | Postman, Swagger / OpenAPI          |
-| Development Tools    | IntelliJ IDEA, VS Code, Git, GitHub |
+| Layer | Technologies |
+|---|---|
+| Frontend | React, JavaScript, HTML, CSS |
+| Build Tool | Vite |
+| Backend | Java, Spring Boot |
+| Backend Architecture | Spring MVC, REST APIs |
+| Security | Spring Security, JWT, BCrypt |
+| Persistence | Spring Data JPA, Hibernate |
+| Database | PostgreSQL |
+| Build Management | Maven |
+| API Testing | Postman, Swagger / OpenAPI |
+| Development Tools | IntelliJ IDEA, VS Code, Git, GitHub |
 
 ---
 
@@ -235,7 +237,7 @@ cd clearpath_backend
 
 Configure your PostgreSQL database connection and JWT secret in your local Spring Boot configuration.
 
-Do not commit database passwords, JWT secrets, or other credentials to GitHub.
+**Important:** Never commit database passwords, JWT secrets, or other credentials to GitHub.
 
 Run the backend:
 
@@ -253,9 +255,7 @@ Run the backend:
 
 The backend runs on:
 
-```text
-http://localhost:8080
-```
+`http://localhost:8080`
 
 ### 3. Frontend Setup
 
@@ -279,9 +279,7 @@ npm run dev
 
 The frontend runs on the Vite development URL, typically:
 
-```text
-http://localhost:5173
-```
+`http://localhost:5173`
 
 Make sure the frontend API configuration points to the running backend.
 
@@ -329,6 +327,6 @@ ClearPath aims to move beyond traditional student record management by combining
 
 ---
 
-\<p align="center">   ⭐ If you find this project interesting, consider giving the repository a star! \</p>
+⭐ If you find this project interesting, consider giving the repository a star!
 
-\<p align="center">   \<strong>ClearPath — Analyze. Improve. Recover. Succeed.\</strong> \</p>
+**ClearPath — Analyze. Improve. Recover. Succeed.**
